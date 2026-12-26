@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Affan Ahmad Khan | Data Analyst</title>
-<meta name="description" content="Affan Ahmad Khan, data analyst in New York City. MSc Data Analytics (Distinction). SQL, Python, Power BI and Tableau projects.">
+<meta name="description" content="Affan Ahmad Khan, data analyst in the New York City area. MSc Data Analytics (Distinction). SQL, Python, Power BI and Tableau projects.">
 <meta property="og:title" content="Affan Ahmad Khan | Data Analyst">
 <meta property="og:description" content="MSc Data Analytics (Distinction). Projects in SQL, Python, Power BI, Tableau and machine learning.">
 <meta property="og:image" content="https://affanahmad66.github.io/crime_map.jpg">
@@ -49,6 +49,11 @@
   .btn.primary:hover{background:#7DD4FA}
   .btn.ghost{color:#fff;border:1px solid rgba(255,255,255,.28)}
   .btn.ghost:hover{background:rgba(255,255,255,.08)}
+
+
+  .hero-grid{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center}
+  .photo{width:260px;height:260px;border-radius:50%;overflow:hidden;border:3px solid var(--cyan);box-shadow:0 0 0 8px rgba(79,195,247,.12),0 20px 40px rgba(0,0,0,.35);background:var(--navy-2)}
+  .photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.18);transform-origin:47% 36%}
 
   /* Stats */
   .stats{margin-top:-36px}
@@ -110,6 +115,8 @@
 
   @media (max-width:900px){
     nav ul{display:none}
+    .hero-grid{grid-template-columns:1fr;gap:28px}
+    .photo{order:-1;width:150px;height:150px}
     .stats .grid{grid-template-columns:repeat(2,1fr)}
     .featured,.about{grid-template-columns:1fr}
     .skills{grid-template-columns:repeat(2,1fr)}
@@ -135,13 +142,14 @@
 </nav>
 
 <header class="hero" id="top">
-  <div class="wrap">
-    <p class="eyebrow">Data Analyst · New York City</p>
+  <div class="wrap hero-grid">
+   <div class="hero-text">
+    <p class="eyebrow">Data Analyst · New York City area</p>
     <h1>Affan Ahmad Khan</h1>
-    <p class="lead">I turn messy data into clear answers. I have an MSc in Data Analytics (Distinction) and hands-on projects in SQL, Python, Power BI and Tableau, from predicting crime hotspots across 1.1 million records to finding out why online shoppers don't come back.</p>
+    <p class="lead">Data analyst with an MSc in Data Analytics (Distinction) and hands-on experience in SQL, Python, Power BI and Tableau. My work ranges from predicting crime hotspots across 1.1 million records to analyzing why e-commerce customers don't return.</p>
     <ul class="chips">
       <li>US work authorized · no sponsorship needed</li>
-      <li>Based in New York City</li>
+      <li>Based in the New York City area</li>
       <li>Open to Data, BI and Product Analyst roles</li>
     </ul>
     <div class="btns">
@@ -150,6 +158,8 @@
       <a class="btn ghost" href="https://www.linkedin.com/in/affanahmad66/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn ghost" href="https://github.com/affanahmad66" target="_blank" rel="noopener">GitHub</a>
     </div>
+   </div>
+   <div class="photo"><img src="profile.jpg" alt="Affan Ahmad Khan" width="260" height="260"></div>
   </div>
 </header>
 
@@ -166,7 +176,7 @@
 
   <section id="work">
     <h2>Featured project</h2>
-    <p class="sub">My MSc dissertation: a model that predicts where crime will rise next month, and explains why.</p>
+    <p class="sub">MSc dissertation: a machine learning model that forecasts next-month crime hotspots and explains the factors behind each prediction.</p>
 
     <article class="featured">
       <div>
@@ -199,7 +209,7 @@
 
   <section>
     <h2>More projects</h2>
-    <p class="sub">Business analysis, dashboards, forecasting and big data. Each one has the full code and write-up on GitHub.</p>
+    <p class="sub">A selection of projects covering customer analytics, business intelligence dashboards, predictive modeling, time-series forecasting and big data processing. Each project includes the complete code, methodology and findings on GitHub, so you can review exactly how the analysis was done.</p>
 
     <div class="cards">
       <article class="card">
@@ -284,14 +294,14 @@
     <h2>About me</h2>
     <div class="about">
       <div>
-        <p>I studied Business Information Systems in Sydney and spent almost three years in an operations support role, where I made weekly reports for managers and kept records accurate. That's where I got hooked on data. I moved to the UK for an MSc in Data Analytics at De Montfort University and finished with a Distinction in 2026.</p>
-        <p>I've now settled in New York City and I'm looking for my first US role as a data, BI or product analyst. The part I enjoy most is when a dataset finally explains something: why customers leave, why ratings drop, or where risk is building up.</p>
-        <p>I care about getting the numbers right. I write down my cleaning rules, check my work before anyone else sees it, and I'd rather catch my own mistake than have someone else find it.</p>
+        <p>I hold a Bachelor of Business Information Systems from Sydney and spent nearly three years in an operations support role, preparing weekly reports for management and maintaining accurate operational records. That experience sparked my interest in data, and I went on to complete an MSc in Data Analytics at De Montfort University in the UK, graduating with a Distinction in 2026.</p>
+        <p>I'm now based in the New York City area and seeking a Data, BI or Product Analyst role. I'm most motivated by analysis that leads to clear business decisions: understanding why customers leave, what drives poor ratings, and where risk is building.</p>
+        <p>I place a high value on accuracy. I document my data cleaning rules, validate my results before sharing them, and make sure every number I report can be traced back to its source.</p>
       </div>
       <aside class="facts">
         <dl>
-          <dt>Education</dt><dd>MSc Data Analytics (Distinction), De Montfort University<br>BBIS, Asia Pacific International College, Sydney</dd>
-          <dt>Location</dt><dd>New York, NY</dd>
+          <dt>Education</dt><dd>MSc Data Analytics (Distinction), De Montfort University<br>Bachelor of Business Information Systems, Asia Pacific International College, Sydney</dd>
+          <dt>Location</dt><dd>New York City area</dd>
           <dt>Work authorization</dt><dd>Authorized to work in the US, no sponsorship needed</dd>
           <dt>Looking for</dt><dd>Data Analyst · BI Analyst · Product Analyst</dd>
         </dl>
@@ -301,12 +311,13 @@
 
   <div class="contact" id="contact">
     <div>
-      <h2>Let's talk</h2>
-      <p>I'm open to data, BI and product analyst roles in New York City. The quickest way to reach me is email.</p>
+      <h2>Get in touch</h2>
+      <p>I'm currently seeking Data, BI and Product Analyst opportunities in the New York City area and welcome conversations with recruiters and hiring managers. Email is the best way to reach me.</p>
     </div>
     <div class="btns">
       <a class="btn primary" href="mailto:affankhan66@gmail.com">affankhan66@gmail.com</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/affanahmad66/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/affanahmad66" target="_blank" rel="noopener">GitHub</a>
       <a class="btn ghost" href="https://www.kaggle.com/affankhan66" target="_blank" rel="noopener">Kaggle</a>
     </div>
   </div>

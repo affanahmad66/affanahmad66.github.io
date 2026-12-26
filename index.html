@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Affan Ahmad Khan | Data Analyst</title>
+<meta name="description" content="Affan Ahmad Khan, data analyst in New York City. MSc Data Analytics (Distinction). SQL, Python, Power BI and Tableau projects.">
+<meta property="og:title" content="Affan Ahmad Khan | Data Analyst">
+<meta property="og:description" content="MSc Data Analytics (Distinction). Projects in SQL, Python, Power BI, Tableau and machine learning.">
+<meta property="og:image" content="https://affanahmad66.github.io/assets/crime_map.jpg">
+<meta property="og:url" content="https://affanahmad66.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1B2D'/%3E%3Crect x='14' y='34' width='8' height='16' rx='2' fill='%234FC3F7'/%3E%3Crect x='28' y='24' width='8' height='26' rx='2' fill='%234FC3F7'/%3E%3Crect x='42' y='14' width='8' height='36' rx='2' fill='%234FC3F7'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --navy:#0F1B2D; --navy-2:#16263D; --cyan:#4FC3F7; --cyan-dark:#0B7FB3;
+    --ink:#1B2430; --muted:#5B6675; --line:#E3E8EF; --bg:#F6F8FB; --white:#fff;
+    --radius:14px; --shadow:0 1px 2px rgba(15,27,45,.06),0 8px 24px rgba(15,27,45,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--cyan-dark);text-decoration:none}
+  a:hover{text-decoration:underline}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  /* Nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(15,27,45,.96);backdrop-filter:blur(6px);border-bottom:1px solid rgba(255,255,255,.06)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  nav .brand{color:#fff;font-weight:700;letter-spacing:.2px}
+  nav .brand span{color:var(--cyan)}
+  nav ul{list-style:none;margin:0;padding:0;display:flex;gap:26px}
+  nav ul a{color:#C9D3E0;font-size:15px}
+  nav ul a:hover{color:#fff;text-decoration:none}
+
+  /* Hero */
+  .hero{background:var(--navy);color:#fff;padding:84px 0 72px}
+  .hero .eyebrow{color:var(--cyan);font-weight:600;font-size:15px;letter-spacing:.4px;text-transform:uppercase;margin:0 0 14px}
+  .hero h1{font-size:clamp(36px,5.4vw,58px);line-height:1.08;margin:0 0 20px;letter-spacing:-.5px}
+  .hero .lead{font-size:clamp(17px,2vw,20px);color:#C9D3E0;max-width:720px;margin:0 0 26px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px;padding:0;list-style:none}
+  .chips li{font-size:14px;color:#E6EDF5;background:var(--navy-2);border:1px solid rgba(255,255,255,.1);padding:6px 12px;border-radius:999px}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:600;font-size:15px;transition:transform .15s,background .15s}
+  .btn:hover{text-decoration:none;transform:translateY(-1px)}
+  .btn.primary{background:var(--cyan);color:var(--navy)}
+  .btn.primary:hover{background:#7DD4FA}
+  .btn.ghost{color:#fff;border:1px solid rgba(255,255,255,.28)}
+  .btn.ghost:hover{background:rgba(255,255,255,.08)}
+
+  /* Stats */
+  .stats{margin-top:-36px}
+  .stats .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .stat{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px}
+  .stat b{display:block;font-size:28px;color:var(--navy);letter-spacing:-.3px}
+  .stat span{color:var(--muted);font-size:14px}
+
+  section{padding:72px 0 0}
+  h2{font-size:30px;margin:0 0 8px;letter-spacing:-.3px}
+  .sub{color:var(--muted);margin:0 0 30px;max-width:680px}
+
+  /* Featured */
+  .featured{display:grid;grid-template-columns:1.15fr 1fr;gap:34px;background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);padding:30px;align-items:start}
+  .featured .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--cyan-dark);background:#E6F6FD;padding:4px 10px;border-radius:999px;margin-bottom:12px}
+  .featured h3{font-size:24px;margin:0 0 12px;line-height:1.25}
+  .featured ul{padding-left:20px;margin:0 0 18px}
+  .featured li{margin-bottom:8px}
+  .shots{display:grid;gap:12px}
+  .shots img{border-radius:10px;border:1px solid var(--line)}
+  .kpis{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 18px}
+  .kpi{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:120px}
+  .kpi b{display:block;font-size:20px;color:var(--navy)}
+  .kpi span{font-size:13px;color:var(--muted)}
+
+  /* Cards */
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+  .card{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+  .card .img{display:block;aspect-ratio:16/9;background:#EEF2F7;overflow:hidden;border-bottom:1px solid var(--line)}
+  .card .img img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .3s}
+  .card:hover .img img{transform:scale(1.03)}
+  .card .body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+  .card h3{font-size:19px;margin:0 0 8px;line-height:1.3}
+  .card p{margin:0 0 14px;color:#3A4555;font-size:15.5px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0;list-style:none}
+  .tags li{font-size:12.5px;color:var(--navy);background:#EEF2F7;padding:3px 9px;border-radius:6px}
+  .links{margin-top:auto;display:flex;gap:16px;font-weight:600;font-size:15px}
+
+  /* Skills */
+  .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .skill{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
+  .skill h3{font-size:16px;margin:0 0 10px;color:var(--navy)}
+  .skill ul{margin:0;padding-left:18px;color:#3A4555;font-size:15px}
+  .skill li{margin-bottom:4px}
+
+  /* About */
+  .about{display:grid;grid-template-columns:1.4fr 1fr;gap:34px;align-items:start}
+  .about p{margin:0 0 14px;font-size:16.5px}
+  .facts{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+  .facts dl{margin:0}
+  .facts dt{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+  .facts dd{margin:2px 0 14px;font-weight:600}
+
+  /* Contact */
+  .contact{background:var(--navy);color:#fff;border-radius:var(--radius);padding:40px;margin:72px 0 0;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+  .contact h2{color:#fff}
+  .contact p{color:#C9D3E0;margin:0;max-width:560px}
+  footer{color:var(--muted);font-size:14px;text-align:center;padding:34px 0 40px}
+
+  @media (max-width:900px){
+    nav ul{display:none}
+    .stats .grid{grid-template-columns:repeat(2,1fr)}
+    .featured,.about{grid-template-columns:1fr}
+    .skills{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:520px){
+    .skills{grid-template-columns:1fr}
+    .contact{padding:28px}
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">Affan <span>Khan</span></a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">Data Analyst · New York City</p>
+    <h1>Affan Ahmad Khan</h1>
+    <p class="lead">I turn messy data into clear answers. I have an MSc in Data Analytics (Distinction) and hands-on projects in SQL, Python, Power BI and Tableau, from predicting crime hotspots across 1.1 million records to finding out why online shoppers don't come back.</p>
+    <ul class="chips">
+      <li>US work authorized · no sponsorship needed</li>
+      <li>Based in New York City</li>
+      <li>Open to Data, BI and Product Analyst roles</li>
+    </ul>
+    <div class="btns">
+      <a class="btn primary" href="#work">See my projects</a>
+      <a class="btn ghost" href="assets/Affan_Khan_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/affanahmad66/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/affanahmad66" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="wrap grid">
+    <div class="stat"><b>1.12M</b><span>police records cleaned and modeled</span></div>
+    <div class="stat"><b>96K</b><span>online orders analyzed in SQL</span></div>
+    <div class="stat"><b>6</b><span>end-to-end projects on GitHub</span></div>
+    <div class="stat"><b>MSc</b><span>Data Analytics, Distinction (2026)</span></div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="work">
+    <h2>Featured project</h2>
+    <p class="sub">My MSc dissertation: a model that predicts where crime will rise next month, and explains why.</p>
+
+    <article class="featured">
+      <div>
+        <span class="tag">MSc Dissertation · Distinction</span>
+        <h3>Explainable Crime Hotspot Prediction</h3>
+        <div class="kpis">
+          <div class="kpi"><b>80.7%</b><span>F1 on unseen months</span></div>
+          <div class="kpi"><b>0.97</b><span>ROC-AUC</span></div>
+          <div class="kpi"><b>2,711</b><span>areas covered</span></div>
+        </div>
+        <ul>
+          <li>Combined 1.12M UK Police records from 70 monthly files, with a written rule for every data problem (missing coordinates, out-of-area records, duplicate IDs).</li>
+          <li>Built a monthly panel with 25 features and tested Random Forest and XGBoost only on months they had never seen, like a real forecast.</li>
+          <li>Showed the trade-off in plain terms: XGBoost caught 169 more hotspots but raised 2.1x more false alarms, so the right model depends on what a missed case costs.</li>
+          <li>Explained each prediction with SHAP and LIME, and built a 3-page Power BI dashboard for people without a technical background.</li>
+        </ul>
+        <ul class="tags">
+          <li>Python</li><li>Random Forest</li><li>XGBoost</li><li>SHAP</li><li>LIME</li><li>Power BI</li>
+        </ul>
+        <div class="links">
+          <a href="https://github.com/affanahmad66/crime-hotspot-prediction-xai" target="_blank" rel="noopener">View on GitHub →</a>
+        </div>
+      </div>
+      <div class="shots">
+        <a href="assets/crime_map.jpg" target="_blank" rel="noopener"><img src="assets/crime_map.jpg" alt="Power BI hotspot prediction map for West Midlands and Warwickshire" loading="lazy"></a>
+        <a href="assets/crime_overview.jpg" target="_blank" rel="noopener"><img src="assets/crime_overview.jpg" alt="Power BI overview page with model metrics and monthly crime trend" loading="lazy"></a>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <h2>More projects</h2>
+    <p class="sub">Business analysis, dashboards, forecasting and big data. Each one has the full code and write-up on GitHub.</p>
+
+    <div class="cards">
+      <article class="card">
+        <a class="img" href="assets/olist_dashboard.jpg" target="_blank" rel="noopener"><img src="assets/olist_dashboard.jpg" alt="Tableau dashboard: late deliveries drive bad reviews" loading="lazy"></a>
+        <div class="body">
+          <h3>E-Commerce Retention &amp; Delivery Analysis</h3>
+          <p>SQL, Python and Tableau analysis of 96K orders from a Brazilian marketplace. Only 3% of customers came back, and late deliveries made a bad review 7x more likely (62% vs 9%). I also built a model that flags at-risk orders before the customer complains.</p>
+          <ul class="tags"><li>SQL</li><li>Python</li><li>scikit-learn</li><li>Tableau</li></ul>
+          <div class="links">
+            <a href="https://github.com/affanahmad66/olist-ecommerce-analytics" target="_blank" rel="noopener">GitHub →</a>
+            <a href="https://www.kaggle.com/code/affankhan66/olist-customer-retention-delivery-analysis" target="_blank" rel="noopener">Kaggle notebook →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="img" href="assets/spotify.jpg" target="_blank" rel="noopener"><img src="assets/spotify.jpg" alt="Spotify Power BI operations dashboard" loading="lazy"></a>
+        <div class="body">
+          <h3>Spotify Operations Dashboard</h3>
+          <p>A one-page Power BI dashboard giving management a quarterly view of revenue, subscribers, ARPU, churn and content performance. Built with a team of five, including DAX measures for ARPU and quarter-on-quarter change.</p>
+          <ul class="tags"><li>Power BI</li><li>DAX</li><li>Data modeling</li></ul>
+          <div class="links"><a href="https://github.com/affanahmad66/spotify-powerbi-dashboard" target="_blank" rel="noopener">GitHub →</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="img" href="assets/hotel_roc.jpg" target="_blank" rel="noopener"><img src="assets/hotel_roc.jpg" alt="ROC curves comparing hotel cancellation models" loading="lazy"></a>
+        <div class="body">
+          <h3>Hotel Booking Cancellation Prediction</h3>
+          <p>Compared 8 logistic regression and decision tree models in SAS Enterprise Miner on 9,875 bookings. The best reached 0.864 ROC-AUC, and its rules show which bookings need a confirmation call.</p>
+          <ul class="tags"><li>SAS Enterprise Miner</li><li>Logistic regression</li><li>Decision trees</li></ul>
+          <div class="links"><a href="https://github.com/affanahmad66/hotel-booking-cancellation-sas" target="_blank" rel="noopener">GitHub →</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="img" href="assets/stock.jpg" target="_blank" rel="noopener"><img src="assets/stock.jpg" alt="Microsoft stock forecast comparison chart" loading="lazy"></a>
+        <div class="body">
+          <h3>Microsoft Stock Price Forecasting</h3>
+          <p>Compared 10 time-series methods, including ARIMA, SARIMA and Holt-Winters, to forecast 12 months ahead. Holt-Winters multiplicative was the most accurate at 7.1% MAPE.</p>
+          <ul class="tags"><li>Python</li><li>statsmodels</li><li>Forecasting</li></ul>
+          <div class="links"><a href="https://github.com/affanahmad66/stock-price-forecasting" target="_blank" rel="noopener">GitHub →</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="img" href="assets/spark.jpg" target="_blank" rel="noopener"><img src="assets/spark.jpg" alt="Heatmap of crime types by police area" loading="lazy"></a>
+        <div class="body">
+          <h3>Big Data Analytics with Spark</h3>
+          <p>Processed 800,899 UK police records with Spark SQL joins, aggregations and window functions, then built a Spark MLlib classification pipeline with 79.6% accuracy.</p>
+          <ul class="tags"><li>PySpark</li><li>Spark SQL</li><li>MLlib</li></ul>
+          <div class="links"><a href="https://github.com/affanahmad66/big-data-analytics-spark" target="_blank" rel="noopener">GitHub →</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="sub">The tools I use, and how I like to work.</p>
+    <div class="skills">
+      <div class="skill">
+        <h3>Data</h3>
+        <ul><li>SQL (joins, CTEs, window functions)</li><li>Python (pandas)</li><li>Spark SQL / PySpark</li><li>Excel (pivot tables, XLOOKUP)</li></ul>
+      </div>
+      <div class="skill">
+        <h3>Dashboards</h3>
+        <ul><li>Power BI (DAX, data modeling)</li><li>Tableau</li><li>KPI reporting</li><li>Excel dashboards</li></ul>
+      </div>
+      <div class="skill">
+        <h3>Analysis &amp; modeling</h3>
+        <ul><li>Random Forest, XGBoost</li><li>Logistic regression, decision trees</li><li>Time-series forecasting</li><li>SHAP and LIME</li></ul>
+      </div>
+      <div class="skill">
+        <h3>How I work</h3>
+        <ul><li>Check and document data first</li><li>Explain results in plain language</li><li>AI tools for SQL and Python, always verified</li><li>Currently learning: GA4, BigQuery, dbt</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About me</h2>
+    <div class="about">
+      <div>
+        <p>I studied Business Information Systems in Sydney and spent almost three years in an operations support role, where I made weekly reports for managers and kept records accurate. That's where I got hooked on data. I moved to the UK for an MSc in Data Analytics at De Montfort University and finished with a Distinction in 2026.</p>
+        <p>I've now settled in New York City and I'm looking for my first US role as a data, BI or product analyst. The part I enjoy most is when a dataset finally explains something: why customers leave, why ratings drop, or where risk is building up.</p>
+        <p>I care about getting the numbers right. I write down my cleaning rules, check my work before anyone else sees it, and I'd rather catch my own mistake than have someone else find it.</p>
+      </div>
+      <aside class="facts">
+        <dl>
+          <dt>Education</dt><dd>MSc Data Analytics (Distinction), De Montfort University<br>BBIS, Asia Pacific International College, Sydney</dd>
+          <dt>Location</dt><dd>New York, NY</dd>
+          <dt>Work authorization</dt><dd>Authorized to work in the US, no sponsorship needed</dd>
+          <dt>Looking for</dt><dd>Data Analyst · BI Analyst · Product Analyst</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <div class="contact" id="contact">
+    <div>
+      <h2>Let's talk</h2>
+      <p>I'm open to data, BI and product analyst roles in New York City. The quickest way to reach me is email.</p>
+    </div>
+    <div class="btns">
+      <a class="btn primary" href="mailto:affankhan66@gmail.com">affankhan66@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/affanahmad66/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://www.kaggle.com/affankhan66" target="_blank" rel="noopener">Kaggle</a>
+    </div>
+  </div>
+
+</main>
+
+<footer>© 2026 Affan Ahmad Khan</footer>
+
+</body>
+</html>
